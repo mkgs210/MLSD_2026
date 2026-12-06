@@ -1,0 +1,15 @@
+{
+  "target_fragments": 159,
+  "voice_references": 46,
+  "repetitions": 3,
+  "reference_words_per_variant": 3534,
+  "reference_characters_per_variant": 14958,
+  "baseline": {
+    "word_errors": 273,
+    "character_errors": 500
+  },
+  "adapted": {
+    "word_errors": 216,
+    "character_errors": 338
+  }
+}
